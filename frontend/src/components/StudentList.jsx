@@ -7,13 +7,13 @@ function StudentList() {
   const [students, setStudents] = useState([]);
   const [editStudent, setEditStudent] = useState(null);
 
-  // ✅ DEFINE FIRST
+ 
   const fetchStudents = async () => {
     const res = await axios.get(API);
     setStudents(res.data);
   };
 
-  // ✅ THEN USE
+  
   useEffect(() => {
     // eslint-disable-next-line react-hooks/set-state-in-effect
     fetchStudents();

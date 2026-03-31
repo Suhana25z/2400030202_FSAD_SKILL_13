@@ -7,7 +7,7 @@ body {
   color: #333;
 }
 
-/* Center container */
+
 #root {
   display: flex;
   justify-content: center;
